@@ -196,7 +196,7 @@ function App({ isAuth = false, authUser = null, onBack, navigateToLogin }) {
     <div className="min-h-screen bg-gray-950 text-gray-100 font-mono">
       <header className={`container header transition-all duration-300 sticky top-0 z-50 ${headerScrolled ? 'bg-gray-900/60 backdrop-blur shadow-lg' : ''}`} style={{alignItems:'center'}}>
         <div style={{display:'flex',alignItems:'center',gap:16}}>
-          <div className="logo">MiMarca</div>
+          <div className="logo">Mi Portafolio</div>
           {onBack && (
             <button onClick={onBack} className="btn secondary" style={{marginLeft:8}}>
               Volver
